@@ -1,0 +1,3 @@
+| ![telegram](http://novy.tv/wp-content/themes/NOVY_B/images/telegram-logo50x50.png) | ![instagram](http://www.androidapksfree.com/wp-content/uploads/2015/03/Instagram-APK-50x50.png) | ![corq](https://lh3.googleusercontent.com/c66Lie28fiarV4wh3Hkp7mIia7OiVlE3F_t63XtTLht5GXThIIhH16nrSBI36maM6xoI0_Ul30fC3SM=w952-h584) |
+| :--------------: | :---------------: | :----------: |
+|[Join our chat!](t.me/acmNYIT)| [Follow us on Instagram!](http://instagram.com/acmnyit) | [RVSP on Corq!](https://nyit.campuslabs.com/engage/organization/ACM)
