@@ -9,5 +9,4 @@ Please use this wiki for access to past workshop instructions, extra readings, a
 ***
 Good luck, 
 
-* telegram: acmnyit
-* insta: acm_nyit 
+Precious
